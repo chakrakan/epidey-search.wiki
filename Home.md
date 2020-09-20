@@ -31,3 +31,4 @@ So chunks would be sentences within the research paper. Query's would be based o
 - https://www.youtube.com/watch?v=AUOf9ZTViAY&t=381s&ab_channel=AngelHack
 - https://github.com/jina-ai/jina-hub
 - https://docs.jina.ai/index.html
+- https://www.freecodecamp.org/news/how-to-think-about-your-data-in-a-different-way-b84306fc2e1d/

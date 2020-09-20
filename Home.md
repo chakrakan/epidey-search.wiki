@@ -8,6 +8,16 @@ Welcome to the epidey-search wiki!
 
 “To overcome that, we need to not treat researchers and clinicians like consumers, but instead, the search must treat them as what they are: researchers looking for new things.”
 
+## Inspiration
+
+The inspiration of the project came from the fact that my significant other will begin her journey in her Masters of Public health, and the problem of information overload are some of the concerns she, and I have together faced while looking for various research papers to gain deeper understanding about a particular topic.
+
+Even for a simple tutorial online in today’s day and age, we have so much information to look through, and we cannot figure out if that is the exact tutorial that will cater to our needs.
+ 
+Putting this problem at scale for those at the forefront of cutting-edge research, it made me realize that numerous human-hours could be cut down if there was some way of providing a sort-of “filter” or representation for the data that researchers are looking for.
+ 
+I stumbled upon word2vec + node2vec and one can see some of the resources I utilized to think of the idea and direction. While there is a lot more reading to be done to uncover the best possible approach for the next steps, the general idea would be to employ graph based visual representation for search results using k-means clustering for the data (in this case, research papers) which can form clusters with regards to each other and the query performed by the user, by forming tighter edges to other papers based on similar opinions, topics, or if they were cited in another paper or not, and so on and so forth. This should further remove the bias that is normally faced when searching for papers somewhere akin to pubmed – which continuously shows keyword-based searches that might make the clinician miss certain relevant articles. 
+
 ## References & Resources Used
 
 #### Document & Chunk

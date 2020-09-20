@@ -43,3 +43,12 @@ So chunks would be sentences within the research paper. Query's would be based o
 - https://docs.jina.ai/index.html
 - https://www.freecodecamp.org/news/how-to-think-about-your-data-in-a-different-way-b84306fc2e1d/
 - https://towardsdatascience.com/sentimental-analysis-using-vader-a3415fef7664
+
+#### Future Considerations
+
+I stumbled upon word2vec + node2vec and one can see some of the resources I utilized to think of the idea and direction. 
+In word2vec, words are linked together by a logical path with vector-based reasoning (vector offset) – e.g King – Man = Royalty, Royalty + Woman = Queen
+
+Therefore, King – Man + Woman = Queen.
+
+While there is a lot more reading to be done to uncover the best possible approach for the next steps, the general idea would be to employ graph based visual representation or search results using k-means clustering for the data (in this case, research papers) which can form clusters with regards to each other and the query performed by the user, by forming tighter edges to other papers based on similar opinions, topics, or if they were cited in another paper or not, and so on and so forth. This should further remove the bias that is normally faced when searching for papers somewhere akin to pubmed – which continuously shows keyword-based searches that might make the clinician miss certain relevant articles. 

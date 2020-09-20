@@ -42,3 +42,4 @@ So chunks would be sentences within the research paper. Query's would be based o
 - https://github.com/jina-ai/jina-hub
 - https://docs.jina.ai/index.html
 - https://www.freecodecamp.org/news/how-to-think-about-your-data-in-a-different-way-b84306fc2e1d/
+- https://towardsdatascience.com/sentimental-analysis-using-vader-a3415fef7664
